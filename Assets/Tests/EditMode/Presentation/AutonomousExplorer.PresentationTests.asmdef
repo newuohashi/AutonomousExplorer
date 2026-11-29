@@ -1,0 +1,7 @@
+{
+  "name": "AutonomousExplorer.PresentationTests",
+  "rootNamespace": "AutonomousExplorer.Tests.EditMode.Presentation",
+  "references": ["AutonomousExplorer.Presentation", "AutonomousExplorer.Infrastructure"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}
