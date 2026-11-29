@@ -1,0 +1,14 @@
+{"fullName":"AutonomousExplorer.Tests.EditMode.Tasks.T005SpatialTests.BattleStopsAtCurrentLogicalPositionAndReleasesReservationOnlyOnce","status":"Passed","duration":0.0119849,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Tasks.T005SpatialTests.CandidateIdentitySortsArgumentsPreservesRequestLinksAndAvoidsCollisions","status":"Passed","duration":0.0059447,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Tasks.T005SpatialTests.ContextCopiesValuesAndFiltersHiddenActorsWithoutChangingLiveState","status":"Passed","duration":0.0153784,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Tasks.T005SpatialTests.ContinuousMovementCrossesBoundaryBeforeArrivalAndCarriesAcrossTurns","status":"Passed","duration":0.0010604,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Tasks.T005SpatialTests.HPZeroClearsActionAndBattleWithoutRevivalOrAffectingAnotherActor","status":"Passed","duration":0.0004579,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Tasks.T005SpatialTests.InvalidElapsedDoesNotChangePosition(-1)","status":"Passed","duration":0.0004199,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Tasks.T005SpatialTests.InvalidElapsedDoesNotChangePosition(double.NaN)","status":"Passed","duration":5.22E-05,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Tasks.T005SpatialTests.InvalidElapsedDoesNotChangePosition(double.PositiveInfinity)","status":"Passed","duration":4.53E-05,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Tasks.T005SpatialTests.InvalidRoutesAndRestoreProgressAreRejected","status":"Passed","duration":0.0010988,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Tasks.T005SpatialTests.MapCopiesTerrainAndSeparatesExplorationDoorsAndEnemySafeRules","status":"Passed","duration":0.0012146,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Tasks.T005SpatialTests.NoSelectionDiffersFromZeroAndDiagnosticCollectionsAreImmutable","status":"Passed","duration":0.0045664,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Tasks.T005SpatialTests.RebuildMoveAndLoadSupportMultipleActorsWithoutOwningTheirPositions","status":"Passed","duration":0.001594,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Tasks.T005SpatialTests.RestoreMidSegmentAndCopyReproduceProgressWithoutAliasing","status":"Passed","duration":0.0007821,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Tasks.T005SpatialTests.TimerExpiryRequiresExplicitCompletionAndSuspensionDoesNotAdvance","status":"Passed","duration":0.0011385,"message":null,"stackTrace":null}
