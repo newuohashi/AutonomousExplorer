@@ -1,0 +1,5 @@
+{"fullName":"AutonomousExplorer.Tests.EditMode.Presentation.T029VisualsettingsTests.ChangingPresentationHasNoGameDefinitionDependencyOrMutation","status":"Passed","duration":0.012844,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Presentation.T029VisualsettingsTests.MissingOrAmbiguousBindingsAreSkippedWithoutChangingAuthoringInput","status":"Passed","duration":0.0009558,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Presentation.T029VisualsettingsTests.UnassignedAssetHasNoFallbacksAndCanBeSerialized","status":"Passed","duration":0.0004903,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Presentation.T029VisualsettingsTests.UnitySerializationPreservesAuthoredCameraAndUxmlMappingWithoutDefaults","status":"Passed","duration":0.0013211,"message":null,"stackTrace":null}
+{"fullName":"AutonomousExplorer.Tests.EditMode.Presentation.T029VisualsettingsTests.UnitySerializationPreservesDirectionalImagesAndToolkitAssetReferences","status":"Passed","duration":0.2901133,"message":null,"stackTrace":null}
