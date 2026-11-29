@@ -1,7 +1,7 @@
 {
   "name": "AutonomousExplorer.EditModeTests",
   "rootNamespace": "AutonomousExplorer.Tests.EditMode",
-  "references": ["AutonomousExplorer.Domain"],
+  "references": ["AutonomousExplorer.Domain", "AutonomousExplorer.Infrastructure"],
   "includePlatforms": ["Editor"],
   "optionalUnityReferences": ["TestAssemblies"],
   "noEngineReferences": true
