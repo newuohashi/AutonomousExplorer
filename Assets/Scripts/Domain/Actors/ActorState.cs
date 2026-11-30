@@ -45,6 +45,15 @@ namespace AutonomousExplorer.Domain.Actors
         public MovementPlan Movement => movement?.Copy();
         public ActionExecutionState Execution { get; private set; }
 
+        /// <summary>Independent expedition working state, including in-flight movement progress.</summary>
+        public ActorState Copy()
+        {
+            var copy = (ActorState)MemberwiseClone();
+            copy.movement = movement?.Copy();
+            // Stats and Execution are immutable values shared safely between working copies.
+            return copy;
+        }
+
         public void SetForward(WorldPosition forward)
         {
             double length = WorldPosition.Distance(default, forward);

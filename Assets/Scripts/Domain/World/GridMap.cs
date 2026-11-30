@@ -34,6 +34,7 @@ namespace AutonomousExplorer.Domain.World
         }
         public int Width => cells.GetLength(0);
         public int Height => cells.GetLength(1);
+        public GridMap Copy() => new GridMap(cells);
         public bool Contains(CellCoord cell) => cell.X >= 0 && cell.Z >= 0 && cell.X < Width && cell.Z < Height;
         public MapCell GetCell(CellCoord cell)
         {
