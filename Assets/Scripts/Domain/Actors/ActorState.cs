@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using AutonomousExplorer.Domain.Actions;
 using AutonomousExplorer.Domain.Common;
 using AutonomousExplorer.Domain.Definitions;
+using AutonomousExplorer.Domain.Enemies;
 using AutonomousExplorer.Domain.Navigation;
 
 namespace AutonomousExplorer.Domain.Actors
@@ -44,6 +45,23 @@ namespace AutonomousExplorer.Domain.Actors
         public double ReevaluationElapsed { get; private set; }
         public MovementPlan Movement => movement?.Copy();
         public ActionExecutionState Execution { get; private set; }
+        public EnemyPursuitState Pursuit { get; private set; }
+
+        public void SetPursuit(EnemyPursuitState pursuit)
+        {
+            RequireAvailable();
+            if (Entity.Kind != EntityKind.Enemy) throw new InvalidOperationException("Only enemies have pursuit memory.");
+            Pursuit = pursuit ?? throw new ArgumentNullException(nameof(pursuit));
+        }
+
+        /// <summary>Cancel a pursuit route at its current logical position, without affecting battle state.</summary>
+        public void ClearPursuit()
+        {
+            if (Pursuit == null) return;
+            Pursuit = null;
+            if (ActionState == ActorActionState.Moving)
+            { movement = null; ActionState = IsAlive ? ActorActionState.Idle : ActorActionState.Incapacitated; }
+        }
 
         /// <summary>Independent expedition working state, including in-flight movement progress.</summary>
         public ActorState Copy()
@@ -112,6 +130,7 @@ namespace AutonomousExplorer.Domain.Actors
             if (!IsAlive && hp > 0) throw new InvalidOperationException("Incapacitated actors cannot rejoin this expedition.");
             HP = hp;
             if (hp > 0) return null;
+            ClearPursuit();
             BattleId = null; BattleElapsed = 0;
             return CancelCurrentAction("Incapacitated");
         }
@@ -120,6 +139,7 @@ namespace AutonomousExplorer.Domain.Actors
             if (!IsAlive || battleId < 0) throw new InvalidOperationException("A living actor and valid battle are required.");
             if (BattleId == battleId) return null;
             if (BattleId.HasValue) throw new InvalidOperationException("Actor already belongs to another battle.");
+            ClearPursuit();
             var released = CancelCurrentAction("BattleStarted");
             BattleId = battleId; BattleElapsed = 0; ActionState = ActorActionState.InBattle;
             return released;
